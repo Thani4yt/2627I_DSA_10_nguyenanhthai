@@ -92,6 +92,4 @@ class Result {
 
         return result;
     }
-
 }
-
